@@ -1,0 +1,11 @@
+release/caritem.o
+release/edge.o
+release/graph.o
+release/main.o
+release/mainwindow.o
+release/vertex.o
+release/moc_caritem.o
+release/moc_edge.o
+release/moc_graph.o
+release/moc_mainwindow.o
+release/moc_vertex.o
